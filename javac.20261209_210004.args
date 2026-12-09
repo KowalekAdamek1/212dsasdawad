@@ -1,0 +1,16 @@
+-d
+/tmp/claude-0/jc
+src/main/java/pl/autofarm/mixin/MultiPlayerGameModeAccessor.java
+src/main/java/pl/autofarm/mixin/GameRendererMixin.java
+src/main/java/pl/autofarm/mixin/LivingEntityMixin.java
+src/main/java/pl/autofarm/mixin/ItemInHandRendererMixin.java
+src/main/java/pl/autofarm/config/FarmConfig.java
+src/main/java/pl/autofarm/AutoFarmClient.java
+src/main/java/pl/autofarm/gui/AutoFarmScreen.java
+src/main/java/pl/autofarm/gui/Widgets.java
+src/main/java/pl/autofarm/gui/Theme.java
+src/main/java/pl/autofarm/gui/Draw.java
+src/main/java/pl/autofarm/render/Hud.java
+src/main/java/pl/autofarm/render/WorldVisuals.java
+src/main/java/pl/autofarm/farm/FarmModule.java
+src/main/java/pl/autofarm/farm/BlockFilter.java
